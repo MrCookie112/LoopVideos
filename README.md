@@ -54,7 +54,7 @@ Les réglages sont dans **Paramètres → BetterDiscord → Plugins**, sur l'ic�
 
 ## Avertissement
 
-Les plugins clients modifient Discord, ce qui va contre ses conditions d'utilisation. Utilisez-les à vos risques. Ce plugin n'est pas affilié à Discord ni à BetterDiscord.
+Les plugins clients modifient Discord, ce qui va contre ses conditions d'utilisation. Utilisez-les à vos risques. Ce plugin n'est pas affilié à Discord.
 
 ## Licence
 
