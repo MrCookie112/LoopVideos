@@ -4,6 +4,7 @@ Plugin [BetterDiscord](https://betterdiscord.app/) qui ajoute deux boutons à la
 
 - **Boucle** : les vidéos recommencent automatiquement à la fin. Le réglage est global (il s'applique à toutes les vidéos) et il est sauvegardé.
 - **Picture-in-Picture** : regardez la vidéo dans une petite fenêtre flottante, par-dessus vos autres applications, pendant que vous continuez à discuter.
+<img width="556" height="235" alt="image" src="https://github.com/user-attachments/assets/b8332fd5-c012-45fb-a2d8-132a6d13eee5" />
 
 ## Fonctionnalités
 
